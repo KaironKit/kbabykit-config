@@ -1,7 +1,7 @@
 # K-BabyKit configuration
 
 K-BabyKit Android 앱의 Plus 무료 개방을 제어하는 공개 설정 저장소입니다.
-육아 기록·분석·일정·가족 연동은 무료이며, Plus 대상은 **음악과 놀이방**뿐입니다.
+육아 기록·분석·일정·기기 내 자동 백업 복원은 무료이며, Plus 대상은 **음악·놀이방·가족 연동**입니다.
 
 ## 무료 개방 설정
 
@@ -16,7 +16,7 @@ K-BabyKit Android 앱의 Plus 무료 개방을 제어하는 공개 설정 저장
 }
 ```
 
-- `plus: true`: 음악과 놀이방을 구매 없이 무료로 개방합니다. 현재 출시 설정입니다.
+- `plus: true`: 음악·놀이방·가족 연동을 구매 없이 무료로 개방합니다. 현재 출시 설정입니다.
 - `plus: false`: 무료 개방을 종료합니다. 실제 Plus 구매자는 계속 이용합니다.
 - `remove_ads`: K-MemoKit PC와 같은 JSON 형식을 유지하기 위한 예약 필드입니다. K-BabyKit에는 광고 제거 상품이 없으므로 기능에 영향을 주지 않습니다. 그대로 유지합니다.
 - 두 값은 따옴표 없는 JSON boolean이어야 합니다. 키 누락·문자열·숫자·잘못된 JSON은 설정 확인 실패로 처리됩니다.
@@ -32,4 +32,5 @@ K-BabyKit Android 앱의 Plus 무료 개방을 제어하는 공개 설정 저장
 https://raw.githubusercontent.com/KaironKit/kbabykit-config/main/update/access_settings.json
 
 무료 개방 중에는 구매가 차단됩니다. 무료 개방을 종료해도 실제 Google Play Plus 구매 권한은 유지됩니다.
+가족 연동은 양방향 연동 및 다른 휴대폰으로 데이터 보내기·받기를 포함합니다. 각 최신 앱이 설치된 기기는 자신의 무료 개방 또는 Play 구매 권한을 확인하며, 기기 내 자동 백업 복원은 계속 무료입니다.
 유료 판매를 시작하기 전 Google Play의 일회성 상품 `kbabykit_plus` 등록, 가격·배포 설정 및 구매 검증 설정을 완료해야 합니다.
